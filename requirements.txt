@@ -1,0 +1,9 @@
+pandas
+geopandas
+shapely
+pyproj
+fiona
+numpy
+requests
+folium
+branca
